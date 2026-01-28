@@ -1,0 +1,313 @@
+Timestamp: 2024-11-20 00:19:46
+Cheriee: 150 lives remaining
+ille: 147 lives remaining
+
+Timestamp: 2024-11-20 00:19:50
+Cheriee: 150 lives remaining
+ille: 144 lives remaining
+
+Timestamp: 2024-11-20 00:19:53
+Cheriee: 150 lives remaining
+ille: 141 lives remaining
+
+Timestamp: 2024-11-20 00:19:57
+Cheriee: 150 lives remaining
+ille: 138 lives remaining
+
+Timestamp: 2024-11-20 00:20:00
+Cheriee: 150 lives remaining
+ille: 134 lives remaining
+
+Timestamp: 2024-11-20 00:20:04
+Cheriee: 150 lives remaining
+ille: 127 lives remaining
+
+Timestamp: 2024-11-20 00:20:07
+Cheriee: 150 lives remaining
+ille: 120 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:12
+Cheriee: 150 lives remaining
+ille: 111 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:16
+Cheriee: 150 lives remaining
+ille: 102 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:20
+Cheriee: 150 lives remaining
+ille: 93 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:24
+Cheriee: 150 lives remaining
+ille: 84 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:28
+Cheriee: 150 lives remaining
+ille: 75 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:31
+Cheriee: 150 lives remaining
+ille: 66 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:35
+Cheriee: 150 lives remaining
+ille: 57 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:39
+Cheriee: 150 lives remaining
+ille: 48 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:42
+Cheriee: 150 lives remaining
+ille: 39 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:46
+Cheriee: 150 lives remaining
+ille: 30 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:49
+Cheriee: 150 lives remaining
+ille: 21 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:53
+Cheriee: 150 lives remaining
+ille: 11 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:20:57
+Cheriee: 150 lives remaining
+ille: 1 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:21:01
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:21:04
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:21:08
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:21:12
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:21:15
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:21:19
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:21:23
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:22:56
+Cheriee: 150 lives remaining
+ille: 140 lives remaining
+
+Timestamp: 2024-11-20 00:23:00
+Cheriee: 150 lives remaining
+ille: 129 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:04
+Cheriee: 150 lives remaining
+ille: 117 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:07
+Cheriee: 150 lives remaining
+ille: 104 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:11
+Cheriee: 150 lives remaining
+ille: 90 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:15
+Cheriee: 150 lives remaining
+ille: 76 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:18
+Cheriee: 150 lives remaining
+ille: 62 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:22
+Cheriee: 150 lives remaining
+ille: 48 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:25
+Cheriee: 150 lives remaining
+ille: 34 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:29
+Cheriee: 150 lives remaining
+ille: 20 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:32
+Cheriee: 150 lives remaining
+ille: 6 lives remaining
+Cherie: 150 lives remaining
+
+Timestamp: 2024-11-20 00:23:36
+Cheriee: 150 lives remaining
+ille: 0 lives remaining
+Cherie: 150 lives remaining
+
+Sun Dec  8 20:28:38 2024 - In lost a life. Remaining lives: 149
+Sun Dec  8 20:28:40 2024 - do lost a life. Remaining lives: 149
+Sun Dec  8 20:28:42 2024 - go lost a life. Remaining lives: 149
+Sun Dec  8 20:28:45 2024 - | lost a life. Remaining lives: 149
+Sun Dec  8 20:28:48 2024 - | lost a life. Remaining lives: 148
+Sun Dec  8 20:28:51 2024 - moke lost a life. Remaining lives: 149
+Sun Dec  8 20:28:54 2024 - Me lost a life. Remaining lives: 149
+Sun Dec  8 20:28:57 2024 - Hawk lost a life. Remaining lives: 149
+Sun Dec  8 20:29:00 2024 - Glory](Seepxe) lost a life. Remaining lives: 149
+Sun Dec  8 20:29:04 2024 - Ryuzaki) lost a life. Remaining lives: 149
+Sun Dec  8 20:29:07 2024 - Ryuzaki) lost a life. Remaining lives: 148
+Sun Dec  8 20:29:10 2024 - (Dirty) lost a life. Remaining lives: 149
+Sun Dec  8 20:29:14 2024 - (TRAPANESE) lost a life. Remaining lives: 149
+Sun Dec  8 20:29:17 2024 - KILL lost a life. Remaining lives: 149
+Sun Dec  8 20:29:20 2024 - killed lost a life. Remaining lives: 149
+Sun Dec  8 20:29:24 2024 - Guild lost a life. Remaining lives: 149
+Sun Dec  8 20:29:27 2024 - Guild lost a life. Remaining lives: 148
+Sun Dec  8 20:29:30 2024 - Gulld lost a life. Remaining lives: 149
+Sun Dec  8 20:29:33 2024 - Defender lost a life. Remaining lives: 149
+Sun Dec  8 20:29:36 2024 - has lost a life. Remaining lives: 149
+Sun Dec  8 20:29:39 2024 - Gonul) lost a life. Remaining lives: 149
+Sun Dec  8 20:29:42 2024 - Saxdude} lost a life. Remaining lives: 149
+Sun Dec  8 20:29:45 2024 - Ketn| lost a life. Remaining lives: 149
+Sun Dec  8 20:29:49 2024 - andihas lost a life. Remaining lives: 149
+Sun Dec  8 20:29:52 2024 - (zeshaas) lost a life. Remaining lives: 149
+Sun Dec  8 20:29:56 2024 - (zeshaas) lost a life. Remaining lives: 148
+Sun Dec  8 20:46:14 2024 - | lost a life. Remaining lives: 149
+Sun Dec  8 20:46:16 2024 - | lost a life. Remaining lives: 148
+Sun Dec  8 20:46:18 2024 - pick lost a life. Remaining lives: 149
+Sun Dec  8 20:46:20 2024 - GearNuttor lost a life. Remaining lives: 149
+Sun Dec  8 20:46:22 2024 - GeaaNutter lost a life. Remaining lives: 149
+Sun Dec  8 20:46:24 2024 - Geaahutter lost a life. Remaining lives: 149
+Sun Dec  8 20:46:26 2024 - : lost a life. Remaining lives: 149
+Sun Dec  8 20:46:29 2024 - SkyPrincess lost a life. Remaining lives: 149
+Sun Dec  8 20:46:31 2024 - can't lost a life. Remaining lives: 149
+Sun Dec  8 20:46:33 2024 - he lost a life. Remaining lives: 149
+Sun Dec  8 20:46:35 2024 - he lost a life. Remaining lives: 148
+Sun Dec  8 20:46:38 2024 - he lost a life. Remaining lives: 147
+Sun Dec  8 20:46:40 2024 - menssage. lost a life. Remaining lives: 149
+Sun Dec  8 20:46:43 2024 - | lost a life. Remaining lives: 147
+Sun Dec  8 20:46:45 2024 - of lost a life. Remaining lives: 149
+Sun Dec  8 20:46:48 2024 - Kira: lost a life. Remaining lives: 149
+Sun Dec  8 20:46:51 2024 - 8D lost a life. Remaining lives: 149
+Sun Dec  8 20:46:54 2024 - Saxdude lost a life. Remaining lives: 149
+Sun Dec  8 20:46:57 2024 - SkyPrincess lost a life. Remaining lives: 148
+Sun Dec  8 20:47:01 2024 - Vonny lost a life. Remaining lives: 149
+Sun Dec  8 20:47:05 2024 - Tanantkilled lost a life. Remaining lives: 149
+Sun Dec  8 20:47:09 2024 - (Glory]/(Seep%e) lost a life. Remaining lives: 149
+Sun Dec  8 20:47:12 2024 - has lost a life. Remaining lives: 149
+Sun Dec  8 20:47:17 2024 - Ryuzaky lost a life. Remaining lives: 149
+Sun Dec  8 20:47:20 2024 - (takute} lost a life. Remaining lives: 149
+Sun Dec  8 20:47:23 2024 - (takute} lost a life. Remaining lives: 148
+Sun Dec  8 20:47:27 2024 - (takute} lost a life. Remaining lives: 147
+Sun Dec  8 20:47:30 2024 - (takute} lost a life. Remaining lives: 146
+Sun Dec  8 20:47:33 2024 - (takute} lost a life. Remaining lives: 145
+Sun Dec  8 20:47:36 2024 - (takute} lost a life. Remaining lives: 144
+Sun Dec  8 20:47:40 2024 - (takute} lost a life. Remaining lives: 143
+Sun Dec  8 20:47:43 2024 - (takute} lost a life. Remaining lives: 142
+Sun Dec  8 20:47:47 2024 - (takute} lost a life. Remaining lives: 141
+Sun Dec  8 20:47:50 2024 - (takute} lost a life. Remaining lives: 140
+Sun Dec  8 20:47:54 2024 - (takute} lost a life. Remaining lives: 139
+Sun Dec  8 20:47:57 2024 - (takute} lost a life. Remaining lives: 138
+Sun Dec  8 20:48:00 2024 - (takute} lost a life. Remaining lives: 137
+Sun Dec  8 20:48:04 2024 - (takute} lost a life. Remaining lives: 136
+Sun Dec  8 20:48:07 2024 - (takute} lost a life. Remaining lives: 135
+Sun Dec  8 20:48:10 2024 - (takute} lost a life. Remaining lives: 134
+Sun Dec  8 20:48:14 2024 - (takute} lost a life. Remaining lives: 133
+Sun Dec  8 20:48:17 2024 - (takute} lost a life. Remaining lives: 132
+Sun Dec  8 20:48:20 2024 - (takute} lost a life. Remaining lives: 131
+Sun Dec  8 20:48:24 2024 - (takute} lost a life. Remaining lives: 130
+Sun Dec  8 20:48:27 2024 - (takute} lost a life. Remaining lives: 129
+Sun Dec  8 20:48:30 2024 - (takute} lost a life. Remaining lives: 128
+Sun Dec  8 20:48:34 2024 - (takute} lost a life. Remaining lives: 127
+Sun Dec  8 20:55:06 2024 - | lost a life. Remaining lives: 148
+Sun Dec  8 20:55:06 2024 - pick lost a life. Remaining lives: 8
+Sun Dec  8 20:55:08 2024 - | lost a life. Remaining lives: 146
+Sun Dec  8 20:55:08 2024 - pick lost a life. Remaining lives: 6
+Sun Dec  8 20:55:10 2024 - pick lost a life. Remaining lives: 148
+Sun Dec  8 20:55:10 2024 - a lost a life. Remaining lives: 8
+Sun Dec  8 20:55:12 2024 - Geaahutter lost a life. Remaining lives: 148
+Sun Dec  8 20:55:12 2024 - < lost a life. Remaining lives: 8
+Sun Dec  8 20:55:14 2024 - Geaahutter lost a life. Remaining lives: 146
+Sun Dec  8 20:55:14 2024 - < lost a life. Remaining lives: 6
+Sun Dec  8 20:55:16 2024 - Hey lost a life. Remaining lives: 148
+Sun Dec  8 20:55:16 2024 - sor0 lost a life. Remaining lives: 8
+Sun Dec  8 20:55:20 2024 - canttise lost a life. Remaining lives: 148
+Sun Dec  8 20:55:20 2024 - your lost a life. Remaining lives: 8
+Sun Dec  8 20:55:22 2024 - he lost a life. Remaining lives: 148
+Sun Dec  8 20:55:22 2024 - can{t'see lost a life. Remaining lives: 8
+Sun Dec  8 20:55:24 2024 - he lost a life. Remaining lives: 146
+Sun Dec  8 20:55:24 2024 - canit lost a life. Remaining lives: 8
+Sun Dec  8 20:55:26 2024 - he lost a life. Remaining lives: 144
+Sun Dec  8 20:55:26 2024 - can{t'see lost a life. Remaining lives: 6
+Sun Dec  8 20:55:28 2024 - he lost a life. Remaining lives: 142
+Sun Dec  8 20:55:28 2024 - can{t'see lost a life. Remaining lives: 4
+Sun Dec  8 20:55:31 2024 - menssage. lost a life. Remaining lives: 148
+Sun Dec  8 20:55:31 2024 - SkyPrincess lost a life. Remaining lives: 8
+Sun Dec  8 20:55:33 2024 - be lost a life. Remaining lives: 148
+Sun Dec  8 20:55:33 2024 - he’s lost a life. Remaining lives: 8
+Sun Dec  8 20:55:38 2024 - do lost a life. Remaining lives: 148
+Sun Dec  8 20:55:38 2024 - In lost a life. Remaining lives: 8
+Sun Dec  8 20:55:41 2024 - 8D lost a life. Remaining lives: 148
+Sun Dec  8 20:55:41 2024 - Prisk: lost a life. Remaining lives: 8
+Sun Dec  8 20:55:44 2024 - | lost a life. Remaining lives: 144
+Sun Dec  8 20:55:44 2024 - 34x lost a life. Remaining lives: 8
+Sun Dec  8 20:55:47 2024 - MKS lost a life. Remaining lives: 148
+Sun Dec  8 20:55:47 2024 - - lost a life. Remaining lives: 8
+Sun Dec  8 20:55:51 2024 - i lost a life. Remaining lives: 148
+Sun Dec  8 20:55:51 2024 - ruff lost a life. Remaining lives: 8
+Sun Dec  8 20:55:54 2024 - Me lost a life. Remaining lives: 148
+Sun Dec  8 20:55:54 2024 - (Shade lost a life. Remaining lives: 8
+Sun Dec  8 20:55:57 2024 - killes lost a life. Remaining lives: 148
+Sun Dec  8 20:55:57 2024 - Glory lost a life. Remaining lives: 8
+Sun Dec  8 20:56:01 2024 - (Glory)/(Seepwe) lost a life. Remaining lives: 148
+Sun Dec  8 20:56:01 2024 - andihas lost a life. Remaining lives: 8
+Sun Dec  8 20:56:05 2024 - RyuzZaKi) lost a life. Remaining lives: 148
+Sun Dec  8 20:56:05 2024 - and|has lost a life. Remaining lives: 8
+Sun Dec  8 20:56:08 2024 - (takute lost a life. Remaining lives: 148
+Sun Dec  8 20:56:08 2024 - and lost a life. Remaining lives: 8
+Sun Dec  8 20:56:12 2024 - Guild lost a life. Remaining lives: 148
+Sun Dec  8 20:56:12 2024 - Master lost a life. Remaining lives: 8
+Sun Dec  8 21:05:01 2024 - menssage lost 4 lives. Remaining lives: 146
+Sun Dec  8 21:05:42 2024 - Guild lost 1 lives. Remaining lives: 149
+Sun Dec  8 21:06:24 2024 - Zesnaas) lost 6 lives. Remaining lives: 144
+Sun Dec  8 21:29:18 2024 - Nerds lost 2 lives. Remaining lives: 148

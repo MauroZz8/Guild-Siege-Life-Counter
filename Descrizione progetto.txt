@@ -1,0 +1,7 @@
+Progetto che registra elabora e fornisce in tempo reale le vite rimaste per ogni player che sono elencate nel feed chat , cosi da facilitare ai giocatori quante vite ogni player ha rimanenti.
+
+Phyton Code.
+
+Il progetto in questo caso è mirato ad un gioco , ma potrebbe essere sviluppato per molto altro.
+
+Molto utile per facilitare ed automatizzare il lavoro di monito.
